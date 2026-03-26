@@ -40,7 +40,7 @@ const Performance = () => {
                     trigger: sectionEl,
                     start: "top bottom",
                     end: "bottom top",
-                    scrub: 1,
+                    scrub: 0.1,
                     invalidateOnRefresh: true,
                 },
             });

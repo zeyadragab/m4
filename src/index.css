@@ -48,7 +48,6 @@
 html {
   width: 100vw;
   overflow-x: hidden;
-  scroll-behavior: smooth;
 }
 
 body {
@@ -235,6 +234,7 @@ body {
 
       img {
         @apply max-w-40 lg:max-w-[27rem] 2xl:max-w-[35rem] object-cover object-center;
+        will-change: left, right, bottom, transform;
       }
 
       .p1 {

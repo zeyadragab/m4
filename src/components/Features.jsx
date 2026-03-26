@@ -39,7 +39,7 @@ const ModelScroll = () => {
                 trigger: '#f-canvas',
                 start: 'top top',
                 end: 'bottom  top',
-                scrub: 1,
+                scrub: 0.1,
                 pin: true,
             }
         });
@@ -50,7 +50,7 @@ const ModelScroll = () => {
                 trigger: '#f-canvas',
                 start: 'top center',
                 end: 'bottom  top',
-                scrub: 1,
+                scrub: 0.1,
             }
         })
 
